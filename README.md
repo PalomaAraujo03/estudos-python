@@ -2,7 +2,7 @@
 
 Este repositório contém meus estudos iniciais em Python.
 
-##  Tecnologias
+## Tecnologias
 - Python
 
 ##  Objetivo
